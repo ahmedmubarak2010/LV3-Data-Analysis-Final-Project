@@ -144,8 +144,6 @@ Insights & Conclusions
 - 🌐 **Portfolio:** [ahmed-mubarak-portfolio-one.vercel.app](https://ahmed-mubarak-portfolio-one.vercel.app/)
 - 💻 **GitHub:** [@ahmedmubarak2010](https://github.com/ahmedmubarak2010)
 - 🔗 **LinkedIn:** [Ahmed Mubarak](https://www.linkedin.com/in/ahmed-mubarak-8564aa303/)
-- 📧 **Email:** [mubarakxahmed2010@gmail.com](mailto:mubarakxahmed2010@gmail.com)
-
 Feel free to connect with me or check out my portfolio and other projects.
 
 ## Author
