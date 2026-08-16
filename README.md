@@ -137,6 +137,16 @@ Insights & Conclusions
 
 [View the project on GitHub](https://github.com/ahmedmubarak2010/LV3-Data-Analysis-Final-Project)
 
+## Contact & Connect
+
+**Ahmed Mubarak** – Data Analysis, AI & Programming Enthusiast
+
+- 💻 **GitHub:** [@ahmedmubarak2010](https://github.com/ahmedmubarak2010)
+- 🔗 **LinkedIn:** [Ahmed Mubarak](https://www.linkedin.com/in/ahmed-mubarak-8564aa303/)
+- 📧 **Email:** [mubarakxahmed2010@gmail.com](mailto:mubarakxahmed2010@gmail.com)
+
+Feel free to connect with me or check out my other projects and work.
+
 ## Author
 
 **Ahmed Mubarak**
